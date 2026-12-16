@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071633"/><stop offset="1" stop-color="#0b2a5e"/></linearGradient><linearGradient id="barra" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="920" height="460" rx="24" fill="url(#fundo)"/>
+<text x="70" y="44" font-size="26" font-weight="700" fill="#eaf4ff">Linhas verdadeiras por exercício</text>
+<text x="70" y="68" font-size="14" fill="#9db9dd">ARA 100 · Lógica Básica — barra cheia = tautologia, barra vazia = contradição</text>
+<line x1="70" y1="364" x2="880" y2="364" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="60" y="368" font-size="12" fill="#9db9dd" text-anchor="end">0</text>
+<line x1="70" y1="294" x2="880" y2="294" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="60" y="298" font-size="12" fill="#9db9dd" text-anchor="end">2</text>
+<line x1="70" y1="224" x2="880" y2="224" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="60" y="228" font-size="12" fill="#9db9dd" text-anchor="end">4</text>
+<line x1="70" y1="154" x2="880" y2="154" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="60" y="158" font-size="12" fill="#9db9dd" text-anchor="end">6</text>
+<line x1="70" y1="84" x2="880" y2="84" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="60" y="88" font-size="12" fill="#9db9dd" text-anchor="end">8</text>
+<rect x="84" y="294" width="107" height="70" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<rect x="84" y="294" width="107" height="70" rx="10" fill="url(#barra)"/>
+<text x="137" y="282" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">2/2</text>
+<text x="137" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">O clássico</text>
+<text x="137" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">tautologia</text>
+<rect x="219" y="294" width="107" height="70" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<text x="272" y="282" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">0/2</text>
+<text x="272" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">Contradição pura</text>
+<text x="272" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">contradição</text>
+<rect x="354" y="224" width="107" height="140" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<rect x="354" y="259" width="107" height="105" rx="10" fill="url(#barra)"/>
+<text x="407" y="212" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">3/4</text>
+<text x="407" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">Promessa</text>
+<text x="407" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">contingência</text>
+<rect x="489" y="224" width="107" height="140" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<rect x="489" y="259" width="107" height="105" rx="10" fill="url(#barra)"/>
+<text x="542" y="212" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">3/4</text>
+<text x="542" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">De Morgan</text>
+<text x="542" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">contingência</text>
+<rect x="624" y="84" width="107" height="280" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<rect x="624" y="259" width="107" height="105" rx="10" fill="url(#barra)"/>
+<text x="677" y="72" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">3/8</text>
+<text x="677" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">Distributiva</text>
+<text x="677" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">contingência</text>
+<rect x="759" y="84" width="107" height="280" rx="10" fill="#ffffff" fill-opacity="0.10"/>
+<rect x="759" y="84" width="107" height="280" rx="10" fill="url(#barra)"/>
+<text x="812" y="72" font-size="17" font-weight="700" fill="#7dd3fc" text-anchor="middle">8/8</text>
+<text x="812" y="388" font-size="13" fill="#eaf4ff" text-anchor="middle">Silogismo</text>
+<text x="812" y="408" font-size="12" fill="#9db9dd" text-anchor="middle">tautologia</text>
+</svg>
