@@ -1,0 +1,4 @@
+{
+  "expressao": "(p ∧ q) → r",
+  "equivalente_a": "¬(p ∧ q) ∨ r"
+}
